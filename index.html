@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | CHIGOVANYIKA TINASHE</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <div class="topbar">
+          <div class="brand">Chigovanyika Tinashe</div>
+          <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+
+        <div class="hero">
+          <div>
+            <p style="color: var(--accent); margin: 0 0 1rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; font-size: 0.95rem;">Frontend Developer & Designer</p>
+            <h1>Hi, I'm <span style="color: var(--accent);">Chigovanyika Tinashe</span>.</h1>
+            <p>
+              I build modern, responsive websites and applications that focus on clean design, fast performance,
+              and great user experience. Explore my latest work and get in touch to collaborate.
+            </p>
+            <div class="buttons">
+              <a class="button" href="#projects">See Projects</a>
+              <a class="button-secondary" href="#contact">Get in Touch</a>
+            </div>
+          </div>
+
+          <aside class="hero-visual">
+            <article class="card">
+              <h3>Latest Launch</h3>
+              <p>Designed a responsive school website, with a modern  AI-powered school management system.</p>
+            </article>
+            <article class="card">
+              <h3>My focus</h3>
+              <p>Creating polished interfaces with HTML, CSS, JavaScript, and accessible design patterns for all screen sizes with a clear and simple UI design.</p>
+            </article>
+            <article class="card">
+              <h3>Available for work</h3>
+              <p>Freelance, internship, or collaborative front-end roles. Let’s build something great together.</p>
+            </article>
+          </aside>
+        </div>
+      </header>
+
+      <main>
+        <section id="about">
+          <h2>About Me</h2>
+          <p class="section-intro">
+            I am a motivated developer with passion for crafting polished user experiences. I enjoy turning ideas into
+            websites that are easy to use, fast to load, and visually engaging.
+          </p>
+          <div class="grid-3">
+            <div class="skill-card">
+              <h3>Design Systems</h3>
+              <p>Strong understanding of layout systems, spacing, typography, and color structure for consistent visuals.</p>
+            </div>
+            <div class="skill-card">
+              <h3>Responsive Web</h3>
+              <p>Built responsive pages that adapt seamlessly across desktops, tablets, and mobile devices.</p>
+            </div>
+            <div class="skill-card">
+              <h3>User Focused</h3>
+              <p>Committed to accessible interactions and interfaces that make websites intuitive for all users.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects">
+          <h2>Projects</h2>
+          <p class="section-intro">
+            These are a few examples of my work. Replace the text with your own project details, links, and technologies.
+          </p>
+          <div class="grid-3">
+            <article class="project-card">
+              <h3>Portfolio Website</h3>
+              <p>Custom personal portfolio site built with HTML, CSS, and JavaScript, showcasing projects and contact details.</p>
+              <div class="chip-list">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">JavaScript</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <h3>Landing Page</h3>
+              <p>High-conversion landing page with modern layout, animations, and responsive sections for mobile-first audiences.</p>
+              <div class="chip-list">
+                <span class="chip">Responsive</span>
+                <span class="chip">Animations</span>
+                <span class="chip">UI/UX</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <h3>App Dashboard</h3>
+              <p>Dashboard layout with data cards, charts, and interactive modules designed for productivity and clarity.</p>
+              <div class="chip-list">
+                <span class="chip">Design</span>
+                <span class="chip">Interaction</span>
+                <span class="chip">Layout</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="skills">
+          <h2>Skills</h2>
+          <p class="section-intro">A snapshot of the tools and technologies I use most often when building projects.</p>
+          <div class="grid-3">
+            <div class="skill-card">
+              <h3>Frontend</h3>
+              <p>HTML, CSS, JavaScript, React, Tailwind CSS, responsive layout, and animation work.</p>
+            </div>
+            <div class="skill-card">
+              <h3>Design</h3>
+              <p>Figma, UI design, accessibility, typography, and visual hierarchy for polished interfaces.</p>
+            </div>
+            <div class="skill-card">
+              <h3>Collaboration</h3>
+              <p>Git workflow, version control, documentation, and working with teammates on shared projects.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact">
+          <h2>Contact</h2>
+          <p class="section-intro">Want to work together? Send me a message and I’ll get back to you soon.</p>
+          <form id="contact-form" class="contact-card">
+            <input type="text" name="name" id="contact-name" placeholder="Your name" aria-label="Your name" required />
+            <input type="email" name="email" id="contact-email" placeholder="Your email" aria-label="Your email" required />
+            <textarea name="message" id="contact-message" placeholder="Your message" aria-label="Your message" required></textarea>
+            <button type="submit">Send Message</button>
+            <p id="contact-status" style="color: var(--muted); margin: 0; font-size: 0.98rem;"></p>
+          </form>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>Designed by Chigovanyika Tinashe</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
